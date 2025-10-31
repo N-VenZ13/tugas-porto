@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio — Novendri</title>
+  <meta name="description" content="Portofolio [Nama] — biodata, karya, dan kontak." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+        <img src="assets/avatar.jpeg" alt="Foto Noven" class="avatar" />
+        <div class="brand-text">
+          <h1>Novendri</h1>
+          <p class="role">Mahasiswa • Pengembang Web • Desainer UI</p>
+        </div>
+      </div>
+
+      <button class="nav-toggle" aria-controls="nav" aria-expanded="false" id="navToggle" aria-label="Buka menu">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="nav" class="nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">Tentang</a></li>
+          <li><a href="#portfolio" class="nav-link">Portofolio</a></li>
+          <li><a href="#contact" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HOME / HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h2 class="hero-title">Hai, saya <span class="accent">Novendri</span>.</h2>
+          <p class="hero-sub">Mahasiswa jurusan Novendri — saya membuat antarmuka yang rapi dan aplikasi web yang fungsional. Berikut adalah beberapa karya saya.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#portfolio">Lihat Karya</a>
+            <a class="btn ghost" href="#contact">Hubungi</a>
+          </div>
+
+          <ul class="quick-stats" aria-hidden="false">
+            <li><strong>3+</strong> proyek nyata</li>
+            <li><strong>2</strong> certificate</li>
+            <li><strong>HTML • CSS • JS</strong></li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <img src="assets/hero-shot.jpg" alt="Gambar karya / foto kerja" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="bio">
+          <h3>Tentang Saya</h3>
+          <p>Perkenalkan, saya <strong>Novendri</strong>, mahasiswa Manajemen Informatika di Politeknik Negeri Sriwijaya. Saya fokus pada pengembangan web front-end, desain UI/UX, dan optimasi performa web.</p>
+
+          <dl class="bio-list">
+            <div>
+              <dt>Tempat, Tgl Lahir</dt>
+              <dd>Banjar Sari, 13 November 2005</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:vevenz13@gmail.com">vevenz13@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Lokasi</dt>
+              <dd>Palembang, Sumatera Selatan</dd>
+            </div>
+            <div>
+              <dt>Pendidikan</dt>
+              <dd>Politeknik Negeri Sriwijaya</dd>
+            </div>
+          </dl>
+
+          <h4>Keahlian</h4>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Figma</span>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <h3>Perjalanan</h3>
+          <ol>
+            <li><strong>2023</strong> — Mulai belajar pengembangan web</li>
+            <li><strong>2024</strong> — Magang sebagai frontend developer</li>
+            <li><strong>2025</strong> — Membangun beberapa proyek portofolio</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h3 class="section-title">Portofolio</h3>
+        <p class="section-desc">Beberapa proyek pilihan — klik untuk melihat detail.</p>
+
+        <div class="portfolio-grid" role="list">
+          <!-- Item: gunakan gambar asli di assets -->
+          <article class="portfolio-card" role="listitem">
+            <button class="pc-thumb" data-title="Website UMKM" data-desc="Website katalog produk UMKM lokal built with HTML/CSS/JS" data-img="assets/proj1.jpg" aria-haspopup="dialog">
+              <img src="assets/proj1-thumb.jpg" alt="Thumbnail proyek website UMKM" loading="lazy">
+              <div class="pc-overlay">
+                <h4>My Istri I</h4>
+                <p>HTML • CSS • JS</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card" role="listitem">
+            <button class="pc-thumb" data-title="Aplikasi ToDo" data-desc="Aplikasi TODO sederhana dengan localStorage" data-img="assets/proj2.jpg" aria-haspopup="dialog">
+              <img src="assets/proj2-thumb.jpg" alt="Thumbnail aplikasi todo" loading="lazy">
+              <div class="pc-overlay">
+                <h4>My Istri II</h4>
+                <p>Vanilla JS</p>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card" role="listitem">
+            <button class="pc-thumb" data-title="Desain UI" data-desc="Prototype UI untuk marketplace" data-img="assets/proj3.jpg" aria-haspopup="dialog">
+              <img src="assets/proj3-thumb.jpg" alt="Thumbnail desain UI" loading="lazy">
+              <div class="pc-overlay">
+                <h4>My Istri III</h4>
+                <p>Figma • Prototyping</p>
+              </div>
+            </button>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Modal / lightbox -->
+      <div id="modal" class="modal" role="dialog" aria-hidden="true" aria-labelledby="modalTitle" aria-modal="true">
+        <div class="modal-content" role="document">
+          <button class="modal-close" id="modalClose" aria-label="Tutup">&times;</button>
+          <div class="modal-body">
+            <img id="modalImg" src="" alt="" loading="lazy">
+            <div class="modal-meta">
+              <h4 id="modalTitle">Judul</h4>
+              <p id="modalDesc">Deskripsi</p>
+              <p><a id="modalView" class="btn small primary" href="#" target="_blank" rel="noopener">Lihat Proyek</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h3>Kontak & Pemesanan</h3>
+          <p>Untuk kerja sama atau pertanyaan, kirim pesan melalui form atau langsung via WhatsApp / Email.</p>
+          <ul class="contact-data">
+            <li><strong>Email:</strong> <a href="mailto:email@domain.com">vevenz13@gmail.com</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">0895-3521-77896</a></li>
+            <li><strong>Lokasi:</strong> Palembang, Indonesia</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <h3>Form Kontak</h3>
+          <p class="muted">Semua field wajib diisi. Validasi berjalan secara real-time.</p>
+
+          <label for="name">Nama</label>
+          <input id="name" name="name" type="text" required minlength="2" placeholder="Nama lengkap">
+
+          <label for="email">Email atau WA</label>
+          <input id="email" name="email" type="text" required placeholder="email@domain.com atau +628...">
+
+          <label for="subject">Subjek</label>
+          <input id="subject" name="subject" type="text" required placeholder="Contoh: Kerja sama proyek">
+
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Tulis pesanmu..."></textarea>
+
+          <div class="form-row">
+            <button type="submit" class="btn primary">Kirim Pesan</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+
+          <div id="formFeedback" role="status" aria-live="polite" class="form-feedback"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> Novendri. Semua hak cipta.</p>
+      <p class="muted">Dibuat untuk penilaian UTS — portofolio dinamis & modern.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
